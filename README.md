@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**ifeomanwogu/ifeomanwogu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ifeoma Nwogu
 
-Here are some ideas to get you started:
+**Associate Professor | Computer Science & Engineering**  
+University at Buffalo, State University of New York
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Artificial intelligence and machine learning
+- Computer vision and pattern recognition
+- 3D human behavior modeling
+- Affective computing
+- AI applications in health and human development
+
+## Teaching
+
+- Pattern Recognition
+- Computer Vision and Image Processing
+- 3D Human Behavior Modeling
+- Advanced AI
+
+---
+
+This GitHub space hosts selected research implementations,
+teaching resources, and computational experiments.
